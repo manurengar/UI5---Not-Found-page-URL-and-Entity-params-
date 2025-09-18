@@ -1,0 +1,13 @@
+<mvc:View controllerName="mrg.strada.controller.NotFound" displayBlock="true"
+  xmlns="sap.m"
+  xmlns:mvc="sap.ui.core.mvc"
+  xmlns:core="sap.ui.core"
+  xmlns:table="sap.ui.table" core:require="{
+		formatter: 'mrg/strada/model/formatter'
+	}">
+  <IllustratedMessage id="notFoundMessage" illustrationType="sapIllus-PageNotFound">
+    <additionalContent>
+      <Button id="NotFoundBtn" text="Take me back to main page" press="onNavToMain"></Button>
+    </additionalContent>
+  </IllustratedMessage>
+</mvc:View> 
